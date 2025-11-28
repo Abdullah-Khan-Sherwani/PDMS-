@@ -1,0 +1,331 @@
+% pdms_termpaper.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{titling}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{sectsty}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multicol}
+
+% ---------- USER ADJUSTABLE ----------
+\newcommand{\SubmissionDate}{\today}
+\newcommand{\Instructor}{Ms. Talat Hameed Davis}
+\newcommand{\Course}{Business Communication}
+% -------------------------------------
+
+% Colors (corporate look)
+\definecolor{pdmsBlue}{HTML}{0B3D91}
+\definecolor{pdmsGray}{HTML}{4A4A4A}
+\definecolor{pdmsLight}{HTML}{F4F6FA}
+
+% Header/Footer with logo
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\includegraphics[height=1.0cm]{logo.png}}
+\rhead{\small \textbf{Pakistan Data Management Services (PDMS)}}
+\cfoot{\thepage}
+
+% Section styling
+\sectionfont{\color{pdmsBlue}\large}
+\subsectionfont{\color{pdmsGray}}
+\titleformat{\section}{\normalfont\Large\bfseries\color{pdmsBlue}}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries\color{pdmsGray}}{\thesubsection}{1em}{}
+
+% Hyperref setup
+\hypersetup{
+  colorlinks=true,
+  linkcolor=pdmsBlue,
+  urlcolor=pdmsBlue,
+  pdftitle={Term Paper - PDMS},
+  pdfauthor={Anas Tabba et al.}
+}
+
+% Title page look
+\pretitle{\begin{center}\vspace*{2cm}\includegraphics[height=2.5cm]{logo.png}\\[1em]\Huge\bfseries}
+\posttitle{\par\end{center}\vspace{0.5em}}
+\predate{}\postdate{}
+
+% Spacing
+\setstretch{1.12}
+
+\begin{document}
+
+% ===================== Title Page =====================
+\begin{titlepage}
+  \centering
+  \vspace*{1.5cm}
+  \includegraphics[height=2.8cm]{logo.png}\\[1.2cm]
+  {\huge\bfseries TERM PAPER}\\[0.6cm]
+  {\LARGE\bfseries Communication Practices at Pakistan Data Management Services (PDMS)}\\[1.2cm]
+  \textbf{Course:} \Course \\[4pt]
+  \textbf{Instructor:} \Instructor \\[4pt]
+  \textbf{Date:} \SubmissionDate \\[1.5cm]
+
+  \textbf{Prepared By:}\\[6pt]
+  \begin{tabular}{ll}
+    Anas Tabba & 28998\\
+    Abdullah Khan Sherwani & 27880\\
+    Zuhair Merchant & 29201\\
+    Tayyib Bin Hisham & 29087\\
+    Hamza Kashif & 29022
+  \end{tabular}
+
+  \vfill
+  \begin{minipage}{0.75\textwidth}
+    \centering
+    {\small \textit{Prepared for the Business Communication course, Institute of Business Administration, Karachi.}}
+  \end{minipage}
+\end{titlepage}
+
+\newpage
+\tableofcontents
+\thispagestyle{empty}
+\newpage
+
+% ===================== Letter of Transmittal =====================
+\section*{Letter of Transmittal}
+\addcontentsline{toc}{section}{Letter of Transmittal}
+\vspace{0.5em}
+
+\noindent Date: \SubmissionDate
+
+\noindent To: \Instructor, \Course, IBA Karachi
+
+\noindent Subject: Submission of Term Paper — Communication Practices at Pakistan Data Management Services (PDMS)
+
+\medskip
+
+Dear \Instructor,\\
+
+We are pleased to submit our term paper titled ``Communication Practices at Pakistan Data Management Services (PDMS)'' prepared in fulfillment of the requirements for the Business Communication and Management course. This report examines PDMS's internal and external communication frameworks, the role of digital tools in coordination, and proposes recommendations to strengthen clarity, security, and stakeholder engagement. The enclosed work reflects primary observations, our previously-submitted project proposal, and supplementary secondary research.
+
+\bigskip
+
+Sincerely,\\[6pt]
+\begin{tabular}{l l}
+Anas Tabba & 28998\\
+Abdullah Khan Sherwani & 27880\\
+Zuhair Merchant & 29201\\
+Tayyib Bin Hisham & 29087\\
+Hamza Kashif & 29022
+\end{tabular}
+
+\newpage
+
+% ===================== Executive Summary =====================
+\section{Executive Summary}
+\label{sec:exec}
+Pakistan Data Management Services (PDMS) is a Karachi-based digital solutions company established in 1989. The company specializes in Urdu/Arabic digitalization, mobile app development, and financial transaction services and has produced globally used applications such as \textit{Quran Majeed} and \textit{EasyUrdu Keyboard}. PDMS maintains a mid-sized team and works with banks, government agencies and international users; the company's operations rely heavily on secure and timely communication across development, operations, client relations and regulatory compliance teams.
+
+This term paper investigates how information flows within PDMS, the effectiveness of their digital and human-mediated communication channels, and how leadership supports coordination during critical product and infrastructure deployments. Based on primary access (project proposal interactions) and secondary sources, we identify strengths — such as product-driven mission alignment, compact team structure, and technical expertise — and challenges, such as managing confidentiality, technical jargon across non-technical stakeholders, and formalizing incident communication protocols. The paper concludes with targeted recommendations (improved incident playbooks, formal client-communication templates, internal knowledge base, and secure escalation protocols) designed to enhance both everyday efficiency and crisis response.
+
+\newpage
+
+% ===================== Introduction =====================
+\section{Introduction}
+\subsection{Purpose of the Study}
+The purpose of this paper is to analyze PDMS’s communication practices and provide evidence-based recommendations to improve internal coordination, stakeholder communication, and crisis response. Given PDMS’s dual roles — product development for consumer-facing apps and mission- critical transaction systems for institutions — communication needs to balance transparency, speed, and confidentiality.
+
+\subsection{Organizational Background}
+PDMS (Pakistan Data Management Services) was founded in 1989 and has a track record of creating Urdu/Arabic digitalization tools and mobile apps that have achieved large numbers of downloads internationally. Key products include \textit{Quran Majeed}, \textit{EasyUrdu Keyboard}, and other localized Islamic applications. The firm supports digital infrastructure projects and collaborates with banks and government agencies for digitalization initiatives. The organization’s vision is \textit{``Connecting people with Allah through technology.''} and its mission emphasizes digitalizing native-language heritage while delivering disruptive innovation. (Source: PDMS website). \vspace{2pt}
+
+% image: featured products
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{a1.png}
+  \caption*{PDMS featured products and mobile apps (image placeholder a1.png).}
+\end{figure}
+
+\newpage
+
+% ===================== Internal and External Communication Framework =====================
+\section{Internal and External Communication Framework}
+\subsection{Internal Communication}
+PDMS operates with a compact technical workforce which favors direct, agile forms of communication. Typical internal channels observed and recommended include:
+\begin{itemize}
+  \item \textbf{Daily Stand-ups \& Sprint Boards:} Short daily syncs for active development teams (15--20 minutes).
+  \item \textbf{Issue Tracking and Ticketing:} Centralized issue tracking (e.g., Jira/GitHub Issues) to log defects, feature requests and operational incidents.
+  \item \textbf{Secure Messaging:} Use of encrypted communication for sensitive material (architectural diagrams, credentials) with clear retention policies.
+  \item \textbf{Knowledge Base:} Internal Confluence/Wiki to capture SOPs, release notes, and playbooks.
+  \item \textbf{Scheduled Leadership Updates:} Weekly leadership briefings and monthly all-hands to cascade strategy and progress.
+\end{itemize}
+
+These channels must support both asynchronous documentation (tickets, knowledge base) and synchronous problem resolution (calls, remote screenshare) in a complementary fashion.
+
+\subsection{External Communication}
+External stakeholders include banks, merchants, government departments, and end-users of mobile apps. External communication must be formal, auditable and compliant with regulatory requirements.
+\begin{itemize}
+  \item \textbf{Client SLAs and Notice Protocols:} For any downtime or transaction anomalies, predefined notification templates and escalation matrices should be used.
+  \item \textbf{Regulatory Reporting:} Secure channels for reports to regulators (e.g., SBP) and compliance documentation.
+  \item \textbf{Public-Facing Announcements:} Carefully worded release notes and service-status pages to avoid unnecessary alarm when incidents occur.
+  \item \textbf{Support Channels:} Dedicated support email/phone and ticket portal for merchants and institutional clients.
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{a2.png}
+  \caption*{PDMS workspace or product screenshot (image placeholder a2.png).}
+\end{figure}
+
+\newpage
+
+% ===================== Digital Tools for Communication =====================
+\section{Digital Tools for Communication}
+PDMS relies on product development and deployment pipelines — therefore the communication tooling should be resilient and secure. Recommended / typical tools:
+\begin{enumerate}
+  \item \textbf{Version Control \& CI:} Git + CI pipelines (GitHub/GitLab + runners) with integrated status alerts.
+  \item \textbf{Issue Tracking:} Jira or GitHub Issues for triage, assignment and SLAs.
+  \item \textbf{Monitoring \& Alerts:} Centralized dashboards (Grafana/Datadog) with on-call routing and runbooks.
+  \item \textbf{Secure Messaging:} Enterprise Slack / Microsoft Teams with SSO and retention policies.
+  \item \textbf{Documentation:} Confluence or internal wiki with role-based access.
+  \item \textbf{Client Portal:} Dedicated portal for merchant reports, invoices and service notices.
+\end{enumerate}
+
+These tools enable asynchronous knowledge capture and reduce cognitive load during incident management.
+
+\newpage
+
+% ===================== Showcasing Activities & Impact =====================
+\section{Showcasing Activities and Organizational Impact}
+PDMS showcases product features and impact through its website, product pages and app store listings. Their consumer apps have large installed bases which reflect strong product-market fit. Effective ways PDMS communicates impact include:
+\begin{itemize}
+  \item Product landing pages with download statistics and key features.
+  \item Case studies for institutional projects (e.g., digitalization projects, transaction platforms).
+  \item Social presence and support pages for end-users.
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{a3.png}
+  \caption*{Marketing / product imagery placeholder (a3.png).}
+\end{figure}
+
+\newpage
+
+% ===================== Challenges in Communication & Adaptive Strategies =====================
+\section{Challenges in Communication and Adaptive Strategies}
+\subsection{Challenges}
+\begin{itemize}
+  \item \textbf{Confidentiality \& Compliance:} Transactional clients require strict control over data flows and records.
+  \item \textbf{Technical \(\rightleftharpoons\) Non-technical Gap:} Translating technical incident root-causes into clear client-facing explanations without jargon.
+  \item \textbf{Incident Response \& Public Messaging:} Avoiding panic while being transparent during outages.
+  \item \textbf{Knowledge Silos:} When tribal knowledge resides with specific developers rather than documented SOPs.
+\end{itemize}
+
+\subsection{Adaptive Strategies}
+\begin{itemize}
+  \item \textbf{Incident Playbooks:} Pre-approved templates for internal triage and external client notifications.
+  \item \textbf{Client-Facing Summaries:} One-page incident briefs that describe impact, mitigation, and next steps.
+  \item \textbf{Tabletop Exercises:} Regular cross-functional drills to practice incident communications.
+  \item \textbf{Role-Based Access:} Limit who can send external notices and ensure legal/regulatory review when needed.
+\end{itemize}
+
+\newpage
+
+% ===================== Building Trust Through Ethical Communication =====================
+\section{Building Trust Through Transparency and Ethical Communication}
+Trust is paramount for a firm operating at the intersection of consumer apps and financial systems. Recommended practices:
+\begin{itemize}
+  \item \textbf{Consistent Transparency:} Publish periodic reliability metrics on a status page.
+  \item \textbf{Ethical Policies:} Clear privacy and data-handling policies aligned to industry standards (PCI-DSS for payments, data protection best practices).
+  \item \textbf{Feedback Loops:} Collect client feedback after incidents and incorporate improvements into SOPs.
+  \item \textbf{Training:} Communication skills training for engineers and client managers to craft precise messages under pressure.
+\end{itemize}
+
+\newpage
+
+% ===================== Audience-Centric Messaging Strategies =====================
+\section{Audience-Centric Messaging Strategies}
+Messages should be tailored for each stakeholder:
+\begin{itemize}
+  \item \textbf{Executives:} High-level impact, metrics, and mitigation timelines.
+  \item \textbf{Technical Teams:} Full incident logs, root-cause analysis, and change requests.
+  \item \textbf{Clients / Merchants:} Practical guidance and clear SLAs for remediation.
+  \item \textbf{End Users:} Actionable steps (e.g., update app) and reassurance where personal data is unaffected.
+\end{itemize}
+
+\newpage
+
+% ===================== SWOT Analysis =====================
+\section{SWOT Analysis}
+\subsection{Strengths}
+\begin{itemize}
+  \item Established product portfolio with large global downloads.
+  \item Specialized expertise in Urdu/Arabic digitalization and mobile apps.
+  \item Compact team enabling fast decision cycles.
+\end{itemize}
+
+\subsection{Weaknesses}
+\begin{itemize}
+  \item Limited formalization of incident communications (based on typical mid-sized IT firms).
+  \item Potential knowledge silos if documentation is not continuously updated.
+\end{itemize}
+
+\subsection{Opportunities}
+\begin{itemize}
+  \item Expand institutional services and formalize client communication packages.
+  \item Use product popularity to strengthen brand trust among merchants.
+\end{itemize}
+
+\subsection{Threats}
+\begin{itemize}
+  \item Cybersecurity incidents impacting client trust.
+  \item Regulatory changes that increase compliance burden.
+\end{itemize}
+
+\newpage
+
+% ===================== Recommendations =====================
+\section{Recommendations}
+\begin{enumerate}
+  \item \textbf{Establish an Incident Communication Playbook:} Templates for each severity level (internal & external).
+  \item \textbf{Centralized Knowledge Base:} Enforce update rules and ownership for SOPs and runbooks.
+  \item \textbf{Client Communication Training:} Train client managers to translate technical incidents into client-focused narratives.
+  \item \textbf{Publish a Service Status Page:} Real-time status messages reduce inbound support noise and improve transparency.
+  \item \textbf{Quarterly Tabletop Drills:} Cross-functional rehearsal of incident response and client notifications.
+\end{enumerate}
+
+\newpage
+
+% ===================== Conclusion =====================
+\section{Conclusion}
+PDMS combines product innovation with institutional digital services that place communication at the heart of operational resilience. With a few targeted process improvements — incident playbooks, documented SOPs, client-ready templates and regular drills — PDMS can elevate both everyday coordination and crisis communications while preserving client trust and regulatory compliance.
+
+\newpage
+
+% ===================== Bibliography =====================
+\section*{Bibliography}
+\addcontentsline{toc}{section}{Bibliography}
+\begin{itemize}
+  \item Pakistan Data Management Services (PDMS) — Official Website. \url{https://pakdata.com/}.
+  \item Group Project Proposal: ``Studying Communication Practices at Pakistan Data Management Services (PDMS)'' (Submitted Nov 3, 2025) — internal project files.
+  \item Business Communication Today — Bovée \& Thill (selected chapters on crisis and stakeholder communication).
+\end{itemize}
+
+\newpage
+
+% ===================== Contribution Sheet =====================
+\section*{Contribution Sheet}
+\addcontentsline{toc}{section}{Contribution Sheet}
+\begin{longtable}{p{8cm} p{3cm} p{3cm}}
+\textbf{Name} & \textbf{ERP} & \textbf{Contributions} \\ \hline
+Anas Tabba & 28998 & Project lead; Executive summary; Introduction; Recommendations \\ \hline
+Abdullah Khan Sherwani & 27880 & Internal communication; Incident playbooks \\ \hline
+Zuhair Merchant & 29201 & Tools and monitoring; Figures and diagrams \\ \hline
+Tayyib Bin Hisham & 29087 & External stakeholder communication; Client templates \\ \hline
+Hamza Kashif & 29022 & Research, bibliography, formatting \\ \hline
+\end{longtable}
+
+\vspace{1cm}
+\noindent \textit{All authors contributed equally to editing and finalization.}
+
+\end{document}
